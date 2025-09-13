@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Data & model files (ignore big stuff)
+*.pkl
+*.pkl.gz
+*.h5
+*.pt
+*.pth
+*.npz
+*.joblib
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+.secrets/
